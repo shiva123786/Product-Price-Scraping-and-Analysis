@@ -26,5 +26,5 @@ cd Automation-Test
 ### Usage:
   - Run the amazonDATA.py script:
     ```
-    python amazonDATA.py
+    python amazonData.py
     ```
