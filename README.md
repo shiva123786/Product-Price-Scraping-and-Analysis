@@ -19,7 +19,7 @@ Make sure you have the following installed on your system:
 Clone the repository to your local machine:
   - Copy code and run on your cmd: 
 ```
-git clone https://github.com/RohitAayushmaan/Automation-Test.git
+git clone  https://github.com/shiva123786/Product-Price-Scraping-and-Analysis.git
 cd Automation-Test
 ```
 
